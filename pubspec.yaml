@@ -1,0 +1,48 @@
+name: to_do_app
+description: "Ứng dụng quản lý công việc (To-Do) đa nền tảng Android, iOS và Web xây dựng bằng Flutter, Riverpod, Hive và GoRouter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Routing
+  go_router: ^14.8.1
+
+  # Offline Local Storage (Android, iOS, Web)
+  hive_flutter: ^1.1.0
+
+  # Immutable Models & JSON Serialization
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Formatting & Localization (vi_VN)
+  intl: ^0.20.2
+
+  # Unique ID Generation
+  uuid: ^4.5.1
+
+  # Local Notifications (15-minute deadline reminders)
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.15
+  freezed: ^2.5.8
+  json_serializable: ^6.9.5
+
+flutter:
+  uses-material-design: true
